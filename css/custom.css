@@ -89,7 +89,9 @@ hr.dropdown-divider{
   margin-bottom:24px;
 }
 
-nav.main-nav ul li ul.dropdown {
+/* Desktop only: on phones the dropdown opens on tap instead (see elements.css) */
+@media screen and (min-width: 950px) {
+  nav.main-nav ul li ul.dropdown {
     position: absolute;
     max-height: 0;
     opacity: 0;
@@ -99,6 +101,7 @@ nav.main-nav ul li ul.dropdown {
     overflow: hidden;
     transform: translateY(-30px);
     transition: transform .3s, opacity .3s, max-height 0s .3s;
+  }
 }
 
 .step-img{
