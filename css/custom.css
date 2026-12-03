@@ -120,3 +120,19 @@ video.bg-video {
   object-fit: cover;
   filter: brightness(0.25); /* same darkening the GIF had via background-blend-mode */
 }
+
+/* Polyrhythms: canvas scales to the screen, keeping a 2:1 shape */
+.polyrhythms-canvas {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  aspect-ratio: 2 / 1;
+  margin: 0 auto;
+  background-color: #000000;
+  cursor: pointer;
+}
+
+.polyrhythms-sound {
+  display: block;
+  margin: 24px auto 0;
+}
