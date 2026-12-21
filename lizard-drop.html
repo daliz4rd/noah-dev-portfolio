@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Noah | Lizard Drop</title>
+  <meta name="description" content="A Windows receiver and an iPhone Shortcut that send full-quality photos, videos and documents from the iPhone Share sheet to the PC over home Wi-Fi in one tap.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="stylesheet" type="text/css" href="css/core.css">
+  <link rel="stylesheet" type="text/css" href="css/animsition.min.css">
+  <link rel="stylesheet" type="text/css" href="css/elements.css">
+  <link rel="stylesheet" type="text/css" href="css/custom.css">
+  <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+  <div id="wrapper" class="animsition">
+    <div id="loader" class="fh">
+      <section class="vcenter">
+        <div class="container">
+          <div class="indicator"> <span class="number">00</span><span class="unit">%</span>
+            <div class="loadbar">
+              <div class="inner"></div>
+            </div>
+          </div>
+          <div class="img-count"><span class="loaded"></span><span class="description">images loaded</span></div>
+        </div>
+      </section>
+    </div>
+    <header id="main-header">
+      <div class="container">
+        <div class="grid">
+          <nav class="main-nav">
+            <div class="responsive-nav">
+              <div class="bar"></div>
+              <div class="bar"></div>
+              <div class="bar"></div>
+            </div>
+            <ul class="nav-links">
+              <li class="col-1 brand"><a href="index.html" aria-label="Noah, home"><span class="logo-text" aria-hidden="true">N</span></a></li>
+              <li class="col-1 has-dropdown"><a href="index.html" class="active nav-link">Work</a>
+                <ul class="dropdown">
+                  <li><h6 class="dropdown-header">DEVELOPMENT</h6></li>
+                  <li><a href="hover-helper.html" class="nav-link">Hover Helper</a></li>
+                  <li><a href="lizard-drop.html" class="nav-link">Lizard Drop</a></li>
+                  <li><a href="bg3-synergy-explorer.html" class="nav-link">BG3 Synergy Explorer</a></li>
+                  <li><a href="polyrhythms.html" class="nav-link">Polyrhythms</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li><h6 class="dropdown-header">DESIGN</h6></li>
+                  <li><a href="projects.html" class="nav-link">View Case Studies</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li><h6 class="dropdown-header">SEE MORE</h6></li>
+                  <li><a href="gallery.html" class="nav-link">Image Gallery</a></li>
+                </ul>
+              </li>
+              <li class="col-1 col-offset-1"><a href="services.html" class="nav-link">Services</a></li>
+              <li class="col-1 col-offset-1"><a href="about.html" class="nav-link">About</a></li>
+              <li class="col-1 col-offset-1"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <div id="inner">
+      <section class="nmb behind-header">
+        <div class="hero">
+          <div style="background-image: url(images/hero/lizard-drop-hero.jpg);background-color: rgba(0, 0, 0, 0.75); background-blend-mode: multiply;" class="bg faded" role="img" aria-label="A photo of a small dog open on an iPhone, about to be shared with Lizard Drop"></div>
+          <div class="vcenter">
+            <div class="container mb-xl">
+              <div class="grid">
+                <div class="col-1">2026</div>
+                <div class="col-7">
+                  <div class="label">Python</div>
+                  <h1 class="animatedText">Lizard Drop</h1>
+                  <h2 class="animatedText">One tap from my iPhone to my PC.</h2>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="mb-xl">
+        <div class="container">
+          <div class="grid content overview">
+            <div class="col-offset-1 col-3">
+              <div class="project-data">
+                <div class="title">Description</div>
+                <p class="project-subheader">A small receiver on my Windows PC and an iPhone Shortcut that send full-quality photos, videos and documents straight from the Share sheet over home Wi-Fi: AirDrop, for an iPhone and Windows.</p>
+                <p>
+                  <a href="#demo" class="btn btn-primary" style="margin-right: 24px; white-space: nowrap;">Watch the demo</a>
+                  <a href="https://github.com/daliz4rd/lizard-drop" target="_blank" rel="noopener" class="btn btn-primary" style="white-space: nowrap;">View the code ↗</a>
+                </p>
+              </div>
+            </div>
+            <div class="col-offset-1 col-1">
+              <div class="project-data">
+                <div class="title">Type</div>
+                <div class="desc">Desktop tool + iPhone Shortcut</div>
+              </div>
+              <div class="project-data">
+                <div class="title">Tools</div>
+                <div class="desc">FastAPI, uv, pytest, Ruff, GitHub Actions</div>
+              </div>
+            </div>
+            <div class="col-1">
+              <div class="project-data">
+                <div class="title">Year</div>
+                <div class="desc">2026</div>
+              </div>
+              <div class="project-data">
+                <div class="title">Languages</div>
+                <div class="desc">Python</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="mb-xl" id="demo">
+        <div class="container">
+          <div class="grid content">
+            <div class="col-8">
+              <!-- No live app: the receiver runs on my own PC, so the page shows a short screen recording instead -->
+              <video src="images/projects/lizard-drop-demo.mp4" poster="images/projects/lizard-drop-poster.jpg"
+                controls muted playsinline loop preload="metadata"
+                aria-label="Demo: pick a photo on the iPhone, tap Share, tap LizardDrop, and it is sent to the PC"
+                style="display: block; height: min(720px, 80vh); width: auto; max-width: 100%; margin: 0 auto; border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 8px; background: #16171a;"></video>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="mb-xl performance">
+        <div class="container">
+          <ul class="accordion">
+            <li class="active">
+              <div class="head">
+                <div class="title">The problem</div>
+              </div>
+              <div class="body">
+                <p class="stats">Sometimes I need a way to get an image from my iPhone to my PC. After experiencing the seamlessness of AirDrop, I felt bitter pangs of frustration every time I attached whatever image or file I needed to an email draft or ran out of space on Google Drive, or found that my desired photo had been compressed to the point of looking like it had been taken by a one-half megapixel potato. I designed Lizard Drop to bring that nice "AirDrop" feeling to a Windows/iPhone ecosystem. Context switching is the enemy of the neurodivergent individual. Now I can pick a photo, tap share, tap LizardDrop, and the file I need is right on my computer where I can use it to do something like put my dog in space in Photoshop.</p>
+              </div>
+            </li>
+            <li>
+              <div class="head">
+                <div class="title">The approach</div>
+              </div>
+              <div class="body">
+                <p class="stats">The phone side is an Apple Shortcut in the Share sheet, so there's no app to install: it posts the file with a secret key to a small Python (FastAPI) server on my PC. The server checks the key before it reads the upload, only accepts known file types, cleans the file name so the sender can't choose where it lands, never overwrites, and sorts photos and videos into Pictures\Phone Media and documents into Downloads\Phone Files, then pops up a Windows notification that opens the folder. The phone finds the PC by its local network name, so it keeps working when the router changes the PC's address. A hyper-critical review before release found that the key check ran after the upload was already stored; I moved it in front, wrote tests that failed on the old code, and CI runs them on Windows for every push.</p>
+              </div>
+            </li>
+            <li>
+              <div class="head">
+                <div class="title">Concepts</div>
+              </div>
+              <div class="body">
+                <div class="grid">
+                  <div class="col-2"><span class="label">Languages &amp; Tools</span>
+                    <ul class="striped inside">
+                      <li>Python</li>
+                      <li>FastAPI + uvicorn</li>
+                      <li>Apple Shortcuts</li>
+                      <li>uv (pyproject + lockfile)</li>
+                      <li>pytest</li>
+                      <li>Ruff (incl. security rules)</li>
+                      <li>GitHub Actions on Windows</li>
+                    </ul>
+                  </div>
+                  <div class="col-2"><span class="label">Programming Concepts</span>
+                    <ul class="striped inside">
+                      <li>HTTP APIs and status codes (201, 401, 413, 415)</li>
+                      <li>Authentication with a shared secret, compared in constant time</li>
+                      <li>Validating uploads (type, size, safe file names, path traversal)</li>
+                      <li>Cleaning up half-written files on any failure</li>
+                      <li>Logging with sender IP</li>
+                      <li>Local networking: IPs, ports, .local names, firewall scoped to the home network</li>
+                      <li>Testing before the bug fix (tests fail on old code)</li>
+                    </ul>
+                  </div>
+                  <div class="col-2"><span class="label">Design Concepts</span>
+                    <ul class="striped inside">
+                      <li>Designing around a real daily loop (fewer app switches)</li>
+                      <li>One tap from where I already am (Share sheet)</li>
+                      <li>Results in a fixed, findable place</li>
+                      <li>Honest limitations section</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="prev-next-container mb-xl">
+        <div class="container">
+          <div class="grid content">
+            <div class="col-4">
+              <div class="vcenter link-container"><a href="hover-helper.html" class="prev-link">
+                  <div class="project-title">Hover Helper</div>
+                  <div class="link-title">Previous project</div>
+                </a></div>
+            </div>
+            <div class="col-4">
+              <div class="vcenter link-container text-right"><a href="bg3-synergy-explorer.html" class="next-link">
+                  <div class="project-title">BG3 Synergy Explorer</div>
+                  <div class="link-title">Next project</div>
+                </a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <footer class="footer">
+      <div class="container"><span>Noah | Creative Developer &copy; 2026</span></div>
+    </footer>
+  </div>
+  <script src="js/vendor.js"></script>
+  <script src="modules/titan-slider/titan-slider.js"></script>
+  <script src="modules/tera-lightbox/tera-lightbox.js"></script>
+  <script src="js/functions.js"></script>
+</body>
+
+</html>

@@ -101,6 +101,14 @@ hr.dropdown-divider{
     overflow: hidden;
     transform: translateY(-30px);
     transition: transform .3s, opacity .3s, max-height 0s .3s;
+    /* Dark panel so the white links stay readable over white hero titles.
+       The negative left margin cancels the side padding, so the links stay
+       lined up under "Work". */
+    background: rgba(12, 12, 14, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    margin-left: -20px;
+    padding: 16px 20px 12px;
   }
 }
 
